@@ -1,0 +1,38 @@
+# Entrega 3 - Proposta de configuracao para um OpenSSH real (sshd_config)
+# Aluno: Carlos Danilo Medeiros Cavalcante
+# Baseado no guia de hardening do OpenSSH, Mozilla OpenSSH Guidelines e OWASP ASVS (V2/V9).
+# Aplicar com cuidado: testar em outra sessao antes de fechar a sessao atual.
+
+# --- Exposicao ---
+Port 22
+ListenAddress 10.0.0.10            # so na interface interna/VPN, nunca 0.0.0.0 em homologacao
+AddressFamily inet
+
+# --- Autenticacao ---
+PermitRootLogin no                 # entra com usuario comum e usa sudo
+PasswordAuthentication no          # so chave publica (evita forca bruta de senha)
+KbdInteractiveAuthentication no
+PermitEmptyPasswords no
+PubkeyAuthentication yes
+AuthenticationMethods publickey
+MaxAuthTries 3
+LoginGraceTime 30
+MaxStartups 10:30:60
+AllowGroups ssh-homologacao        # so quem esta neste grupo
+
+# --- Algoritmos modernos (sem CBC, sem SHA-1) ---
+KexAlgorithms sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org
+Ciphers chacha20-poly1305@openssh.com,aes256-gcm@openssh.com,aes128-gcm@openssh.com
+MACs hmac-sha2-512-etm@openssh.com,hmac-sha2-256-etm@openssh.com
+HostKeyAlgorithms ssh-ed25519,rsa-sha2-512,rsa-sha2-256
+HostKey /etc/ssh/ssh_host_ed25519_key
+
+# --- Sessao ---
+X11Forwarding no
+AllowAgentForwarding no
+AllowTcpForwarding no
+ClientAliveInterval 300
+ClientAliveCountMax 2
+
+# --- Registro (para auditoria) ---
+LogLevel VERBOSE                   # registra a impressao digital da chave usada no login

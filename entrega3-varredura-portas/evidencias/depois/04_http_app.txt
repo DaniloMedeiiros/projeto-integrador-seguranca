@@ -1,0 +1,101 @@
+# Nmap 7.993 scan initiated Tue Dec  1 22:24:55 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sV -p 8080 --script http-headers,http-title -oN "C:\\Users\\danii\\OneDrive\\Área de Trabalho\\projeto-integrador-seguranca\\entrega3-varredura-portas\\evidencias\\depois\\04_http_app.txt" 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00s latency).
+
+PORT     STATE SERVICE    VERSION
+8080/tcp open  http-proxy servidor
+|_http-server-header: servidor
+| http-headers: 
+|   Server: servidor
+|   Date: Wed, 02 Dec 2026 01:25:31 GMT
+|   Content-Type: text/html; charset=utf-8
+|   X-Content-Type-Options: nosniff
+|   X-Frame-Options: DENY
+|   Content-Security-Policy: default-src 'self'
+|   Referrer-Policy: no-referrer
+|   Content-Length: 184
+|   
+|_  (Request type: GET)
+| fingerprint-strings: 
+|   GetRequest: 
+|     HTTP/1.0 200 OK
+|     Server: servidor
+|     Date: Wed, 02 Dec 2026 01:25:01 GMT
+|     Content-Type: text/html; charset=utf-8
+|     X-Content-Type-Options: nosniff
+|     X-Frame-Options: DENY
+|     Content-Security-Policy: default-src 'self'
+|     Referrer-Policy: no-referrer
+|     Content-Length: 184
+|     <!doctype html><html><head><meta charset='utf-8'><title>Sistema em Homologacao</title></head><body><h1>Sistema em Homologacao</h1><p>Ambiente de testes (laboratorio).</p></body></html>
+|   HTTPOptions: 
+|     HTTP/1.0 501 Unsupported method ('OPTIONS')
+|     Server: servidor
+|     Date: Wed, 02 Dec 2026 01:25:01 GMT
+|     Connection: close
+|     Content-Type: text/html;charset=utf-8
+|     Content-Length: 360
+|     <!DOCTYPE HTML>
+|     <html lang="en">
+|     <head>
+|     <meta charset="utf-8">
+|     <title>Error response</title>
+|     </head>
+|     <body>
+|     <h1>Error response</h1>
+|     <p>Error code: 501</p>
+|     <p>Message: Unsupported method ('OPTIONS').</p>
+|     <p>Error code explanation: 501 - Server does not support this operation.</p>
+|     </body>
+|     </html>
+|   RTSPRequest: 
+|     <!DOCTYPE HTML>
+|     <html lang="en">
+|     <head>
+|     <meta charset="utf-8">
+|     <title>Error response</title>
+|     </head>
+|     <body>
+|     <h1>Error response</h1>
+|     <p>Error code: 400</p>
+|     <p>Message: Bad request version ('RTSP/1.0').</p>
+|     <p>Error code explanation: 400 - Bad request syntax or unsupported method.</p>
+|     </body>
+|_    </html>
+|_http-title: Sistema em Homologacao
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.993%I=7%D=12/1%Time=6B0F736D%P=i686-pc-windows-windows
+SF:%r(GetRequest,1C2,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20servidor\r\nDat
+SF:e:\x20Wed,\x2002\x20Dec\x202026\x2001:25:01\x20GMT\r\nContent-Type:\x20
+SF:text/html;\x20charset=utf-8\r\nX-Content-Type-Options:\x20nosniff\r\nX-
+SF:Frame-Options:\x20DENY\r\nContent-Security-Policy:\x20default-src\x20's
+SF:elf'\r\nReferrer-Policy:\x20no-referrer\r\nContent-Length:\x20184\r\n\r
+SF:\n<!doctype\x20html><html><head><meta\x20charset='utf-8'><title>Sistema
+SF:\x20em\x20Homologacao</title></head><body><h1>Sistema\x20em\x20Homologa
+SF:cao</h1><p>Ambiente\x20de\x20testes\x20\(laboratorio\)\.</p></body></ht
+SF:ml>")%r(HTTPOptions,21D,"HTTP/1\.0\x20501\x20Unsupported\x20method\x20\
+SF:('OPTIONS'\)\r\nServer:\x20servidor\r\nDate:\x20Wed,\x2002\x20Dec\x2020
+SF:26\x2001:25:01\x20GMT\r\nConnection:\x20close\r\nContent-Type:\x20text/
+SF:html;charset=utf-8\r\nContent-Length:\x20360\r\n\r\n<!DOCTYPE\x20HTML>\
+SF:n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\x20\x20\x20\x20<
+SF:title>Error\x20response</title>\n\x20\x20\x20\x20</head>\n\x20\x20\x20\
+SF:x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\x20response</h1>\n
+SF:\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x20501</p>\n\x20\x20\
+SF:x20\x20\x20\x20\x20\x20<p>Message:\x20Unsupported\x20method\x20\('OPTIO
+SF:NS'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code\x20explan
+SF:ation:\x20501\x20-\x20Server\x20does\x20not\x20support\x20this\x20opera
+SF:tion\.</p>\n\x20\x20\x20\x20</body>\n</html>\n")%r(RTSPRequest,16C,"<!D
+SF:OCTYPE\x20HTML>\n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\
+SF:x20\x20\x20\x20<title>Error\x20response</title>\n\x20\x20\x20\x20</head
+SF:>\n\x20\x20\x20\x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\x2
+SF:0response</h1>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x2040
+SF:0</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Message:\x20Bad\x20request\x2
+SF:0version\x20\('RTSP/1\.0'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>E
+SF:rror\x20code\x20explanation:\x20400\x20-\x20Bad\x20request\x20syntax\x2
+SF:0or\x20unsupported\x20method\.</p>\n\x20\x20\x20\x20</body>\n</html>\n"
+SF:);
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Dec  1 22:25:32 2026 -- 1 IP address (1 host up) scanned in 37.63 seconds

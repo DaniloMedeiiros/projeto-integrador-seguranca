@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.993 scan initiated Tue Dec  1 22:22:51 2026 as: &quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -sV -p- -T4 -oN &quot;C:\\Users\\danii\\OneDrive\\&#xc1;rea de Trabalho\\projeto-integrador-seguranca\\entrega3-varredura-portas\\evidencias\\antes\\01_todas_portas.txt&quot; -oX &quot;C:\\Users\\danii\\OneDrive\\&#xc1;rea de Trabalho\\projeto-integrador-seguranca\\entrega3-varredura-portas\\evidencias\\antes\\01_todas_portas.xml&quot; 127.0.0.1 -->
+<nmaprun scanner="nmap" args="&quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -sV -p- -T4 -oN &quot;C:\\Users\\danii\\OneDrive\\&#xc1;rea de Trabalho\\projeto-integrador-seguranca\\entrega3-varredura-portas\\evidencias\\antes\\01_todas_portas.txt&quot; -oX &quot;C:\\Users\\danii\\OneDrive\\&#xc1;rea de Trabalho\\projeto-integrador-seguranca\\entrega3-varredura-portas\\evidencias\\antes\\01_todas_portas.xml&quot; 127.0.0.1" start="1796174571" startstr="Tue Dec  1 22:22:51 2026" version="7.993" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="65535" services="1-65535"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796174572" endtime="1796174594"><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="127.0.0.1" addrtype="ipv4"/>
+<hostnames>
+<hostname name="localhost" type="PTR"/>
+</hostnames>
+<ports><extraports state="closed" count="65516">
+<extrareasons reason="reset" count="65516" proto="tcp" ports="1-134,136,138-444,446-2120,2122-2221,2223-5039,5041-6462,6464-7999,8001-8079,8081-27035,27037-49663,49669,49671-52894,52897-57690,57692-65535"/>
+</extraports>
+<port protocol="tcp" portid="135"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="msrpc" product="Microsoft Windows RPC" ostype="Windows" method="probed" conf="10"><cpe>cpe:/o:microsoft:windows</cpe></service></port>
+<port protocol="tcp" portid="137"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="netbios-ns" method="table" conf="3"/></port>
+<port protocol="tcp" portid="445"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="microsoft-ds" method="table" conf="3"/></port>
+<port protocol="tcp" portid="2121"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="ftp" product="pyftpdlib" version="2.2.0" method="probed" conf="10"><cpe>cpe:/a:giampaolo_rodola:pyftpdlib</cpe></service></port>
+<port protocol="tcp" portid="2222"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="ssh" product="Paramiko Python sshd" version="5.1.0" extrainfo="protocol 2.0" method="probed" conf="10"/></port>
+<port protocol="tcp" portid="5040"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="6463"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="8000"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="http" product="SimpleHTTPServer" version="0.6" extrainfo="Python 3.12.10" method="probed" conf="10"><cpe>cpe:/a:python:simplehttpserver:0.6</cpe></service></port>
+<port protocol="tcp" portid="8080"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="http" product="BaseHTTPServer" version="0.6" extrainfo="Python 3.12.10" method="probed" conf="10"><cpe>cpe:/a:python:python:3.12.10</cpe></service></port>
+<port protocol="tcp" portid="27036"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="steam" product="Valve Steam In-Home Streaming service" extrainfo="TLSv1.2 PSK" tunnel="ssl" method="probed" conf="10"/></port>
+<port protocol="tcp" portid="49664"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="49665"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="49666"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="49667"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="49668"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="49670"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="52895"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="52896"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="57691"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="unknown" servicefp="SF-Port57691-TCP:V=7.993%I=7%D=12/1%Time=6B0F72F6%P=i686-pc-windows-windows%r(GetRequest,C0,&quot;HTTP/1\.0\x20400\x20Bad\x20Request\r\nContent-Type:\x20application/json\r\nContent-Length:\x2093\r\nConnection:\x20close\r\n\r\n{\&quot;status\&quot;:102,\&quot;statusString\&quot;:\&quot;ERROR-BAD-REQUEST\&quot;,\&quot;spotifyError\&quot;:0,\&quot;responseSource\&quot;:\&quot;Spotify\&quot;}&quot;)%r(HTTPOptions,C0,&quot;HTTP/1\.0\x20400\x20Bad\x20Request\r\nContent-Type:\x20application/json\r\nContent-Length:\x2093\r\nConnection:\x20close\r\n\r\n{\&quot;status\&quot;:102,\&quot;statusString\&quot;:\&quot;ERROR-BAD-REQUEST\&quot;,\&quot;spotifyError\&quot;:0,\&quot;responseSource\&quot;:\&quot;Spotify\&quot;}&quot;)%r(FourOhFourRequest,C0,&quot;HTTP/1\.0\x20400\x20Bad\x20Request\r\nContent-Type:\x20application/json\r\nContent-Length:\x2093\r\nConnection:\x20close\r\n\r\n{\&quot;status\&quot;:102,\&quot;statusString\&quot;:\&quot;ERROR-BAD-REQUEST\&quot;,\&quot;spotifyError\&quot;:0,\&quot;responseSource\&quot;:\&quot;Spotify\&quot;}&quot;);" method="table" conf="3"/></port>
+</ports>
+<times srtt="232" rttvar="375" to="100000"/>
+</host>
+<runstats><finished time="1796174594" timestr="Tue Dec  1 22:23:14 2026" summary="Nmap done at Tue Dec  1 22:23:14 2026; 1 IP address (1 host up) scanned in 22.92 seconds" elapsed="22.92" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

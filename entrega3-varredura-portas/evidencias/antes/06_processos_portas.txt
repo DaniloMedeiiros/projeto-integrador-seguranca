@@ -1,0 +1,41 @@
+﻿
+LocalAddress LocalPort Processo             
+------------ --------- --------             
+::                 135 svchost              
+0.0.0.0            135 svchost              
+192.168.15.7       139 System               
+::                 445 System               
+127.0.0.1         2121 python               
+127.0.0.1         2222 python               
+0.0.0.0           5040 svchost              
+127.0.0.1         6463 Discord              
+127.0.0.1         8000 python               
+127.0.0.1         8080 python               
+0.0.0.0          27036 steam                
+::1              42050 OneDrive.Sync.Service
+::               49664 lsass                
+0.0.0.0          49664 lsass                
+::               49665 wininit              
+0.0.0.0          49665 wininit              
+::               49666 svchost              
+0.0.0.0          49666 svchost              
+::               49667 svchost              
+0.0.0.0          49667 svchost              
+::               49668 spoolsv              
+0.0.0.0          49668 spoolsv              
+::1              49669 jhi_service          
+::               49670 services             
+0.0.0.0          49670 services             
+127.0.0.1        52895 steam                
+127.0.0.1        52896 steam                
+0.0.0.0          57691 SpotifyLauncher      
+
+
+
+Name    Enabled DefaultInboundAction
+----    ------- --------------------
+Domain     True        NotConfigured
+Private    True        NotConfigured
+Public     True        NotConfigured
+
+

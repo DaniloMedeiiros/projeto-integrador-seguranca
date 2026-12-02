@@ -1,0 +1,57 @@
+test_fluxo_normal_corrigida (__main__.TestUsoNormal.test_fluxo_normal_corrigida) ... ok
+test_senha_errada_nao_entra_corrigida (__main__.TestUsoNormal.test_senha_errada_nao_entra_corrigida) ... ok
+test_V01 (__main__.TestVersaoCorrigida.test_V01)
+V01 SQL Injection no login ... ok
+test_V02 (__main__.TestVersaoCorrigida.test_V02)
+V02 Senha em MD5 sem sal ... ok
+test_V03 (__main__.TestVersaoCorrigida.test_V03)
+V03 XSS armazenado ... ok
+test_V04 (__main__.TestVersaoCorrigida.test_V04)
+V04 IDOR (nota de outro usuario) ... ok
+test_V05 (__main__.TestVersaoCorrigida.test_V05)
+V05 Sessao forjada com SECRET_KEY do codigo ... ok
+test_V06 (__main__.TestVersaoCorrigida.test_V06)
+V06 CSRF (POST sem token) ... ok
+test_V07 (__main__.TestVersaoCorrigida.test_V07)
+V07 Injecao de comando no ping ... ok
+test_V08 (__main__.TestVersaoCorrigida.test_V08)
+V08 Forca bruta sem limite ... ok
+test_V09 (__main__.TestVersaoCorrigida.test_V09)
+V09 Debug/cookie/cabecalhos ... ok
+test_V01 (__main__.TestVersaoVulneravel.test_V01)
+V01 SQL Injection no login ... ok
+test_V02 (__main__.TestVersaoVulneravel.test_V02)
+V02 Senha em MD5 sem sal ... ok
+test_V03 (__main__.TestVersaoVulneravel.test_V03)
+V03 XSS armazenado ... ok
+test_V04 (__main__.TestVersaoVulneravel.test_V04)
+V04 IDOR (nota de outro usuario) ... ok
+test_V05 (__main__.TestVersaoVulneravel.test_V05)
+V05 Sessao forjada com SECRET_KEY do codigo ... ok
+test_V06 (__main__.TestVersaoVulneravel.test_V06)
+V06 CSRF (POST sem token) ... ok
+test_V07 (__main__.TestVersaoVulneravel.test_V07)
+V07 Injecao de comando no ping ... ok
+test_V08 (__main__.TestVersaoVulneravel.test_V08)
+V08 Forca bruta sem limite ... ok
+test_V09 (__main__.TestVersaoVulneravel.test_V09)
+V09 Debug/cookie/cabecalhos ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 4.771s
+
+OK
+
+==============================================================================
+Cod  Ataque                                    Vulneravel      Corrigida
+------------------------------------------------------------------------------
+V01  SQL Injection no login                    EXPLORADO       bloqueado
+V02  Senha em MD5 sem sal                      EXPLORADO       bloqueado
+V03  XSS armazenado                            EXPLORADO       bloqueado
+V04  IDOR (nota de outro usuario)              EXPLORADO       bloqueado
+V05  Sessao forjada com SECRET_KEY do codigo   EXPLORADO       bloqueado
+V06  CSRF (POST sem token)                     EXPLORADO       bloqueado
+V07  Injecao de comando no ping                EXPLORADO       bloqueado
+V08  Forca bruta sem limite                    EXPLORADO       bloqueado
+V09  Debug/cookie/cabecalhos                   EXPLORADO       bloqueado
+==============================================================================

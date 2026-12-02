@@ -1,0 +1,24 @@
+Testando o SSH do laboratorio no modo: endurecido
+test_chave_autorizada_entra (__main__.TestSSH.test_chave_autorizada_entra) ... ok
+test_chave_desconhecida_nao_entra (__main__.TestSSH.test_chave_desconhecida_nao_entra) ... ok
+test_cliente_so_com_cifra_cbc (__main__.TestSSH.test_cliente_so_com_cifra_cbc)
+Um cliente 'antigo' que so fala aes-cbc + hmac-sha1. ... Exception (client): Incompatible ssh server (no acceptable ciphers)
+Traceback (most recent call last):
+  File "C:\Users\danii\OneDrive\Área de Trabalho\projeto-integrador-seguranca\venv\Lib\site-packages\paramiko\transport.py", line 2094, in run
+    self._handler_table[ptype](m)
+  File "C:\Users\danii\OneDrive\Área de Trabalho\projeto-integrador-seguranca\venv\Lib\site-packages\paramiko\transport.py", line 2214, in _negotiate_keys
+    self._parse_kex_init(m)
+  File "C:\Users\danii\OneDrive\Área de Trabalho\projeto-integrador-seguranca\venv\Lib\site-packages\paramiko\transport.py", line 2502, in _parse_kex_init
+    raise IncompatiblePeer(
+paramiko.ssh_exception.IncompatiblePeer: Incompatible ssh server (no acceptable ciphers)
+
+ok
+test_login_por_senha_nao_entra (__main__.TestSSH.test_login_por_senha_nao_entra) ... ok
+test_metodos_de_autenticacao (__main__.TestSSH.test_metodos_de_autenticacao) ... 
+    metodos anunciados: ['publickey']
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.369s
+
+OK

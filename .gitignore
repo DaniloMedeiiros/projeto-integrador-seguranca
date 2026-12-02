@@ -1,0 +1,12 @@
+# ambiente virtual e cache do Python
+venv/
+__pycache__/
+*.pyc
+
+# documentos em PDF (entregues pelo Teams, nao vao para o GitHub)
+docs/
+
+# arquivos gerados na hora pelos laboratorios (chaves, bancos, logs)
+entrega3-varredura-portas/lab_arquivos/
+*.db
+seguranca.log

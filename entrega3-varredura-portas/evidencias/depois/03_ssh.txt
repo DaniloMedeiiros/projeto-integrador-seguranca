@@ -1,0 +1,45 @@
+# Nmap 7.993 scan initiated Tue Dec  1 22:24:48 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sV -p 2222 --script ssh-auth-methods,ssh2-enum-algos,ssh-hostkey -oN "C:\\Users\\danii\\OneDrive\\Área de Trabalho\\projeto-integrador-seguranca\\entrega3-varredura-portas\\evidencias\\depois\\03_ssh.txt" 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00s latency).
+
+PORT     STATE SERVICE VERSION
+2222/tcp open  ssh     (protocol 2.0)
+| ssh-auth-methods: 
+|   Supported authentication methods: 
+|_    publickey
+| ssh2-enum-algos: 
+|   kex_algorithms: (9)
+|       mlkem768x25519-sha256
+|       curve25519-sha256@libssh.org
+|       ecdh-sha2-nistp256
+|       ecdh-sha2-nistp384
+|       ecdh-sha2-nistp521
+|       diffie-hellman-group16-sha512
+|       diffie-hellman-group-exchange-sha256
+|       diffie-hellman-group14-sha256
+|       kex-strict-s-v00@openssh.com
+|   server_host_key_algorithms: (2)
+|       rsa-sha2-512
+|       rsa-sha2-256
+|   encryption_algorithms: (5)
+|       aes128-ctr
+|       aes192-ctr
+|       aes256-ctr
+|       aes128-gcm@openssh.com
+|       aes256-gcm@openssh.com
+|   mac_algorithms: (4)
+|       hmac-sha2-256
+|       hmac-sha2-512
+|       hmac-sha2-256-etm@openssh.com
+|       hmac-sha2-512-etm@openssh.com
+|   compression_algorithms: (1)
+|_      none
+| fingerprint-strings: 
+|   NULL: 
+|_    SSH-2.0-Servidor
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port2222-TCP:V=7.993%I=7%D=12/1%Time=6B0F7366%P=i686-pc-windows-windows
+SF:%r(NULL,12,"SSH-2\.0-Servidor\r\n");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Dec  1 22:24:54 2026 -- 1 IP address (1 host up) scanned in 6.41 seconds

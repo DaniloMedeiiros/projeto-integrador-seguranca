@@ -1,0 +1,352 @@
+== Fase: depois | alvo: 127.0.0.1 | inicio: 01/12/2026 22:24:02 ==
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-01 22:24 -0300
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000037s latency).
+Not shown: 65518 closed tcp ports (reset)
+PORT      STATE    SERVICE       VERSION
+135/tcp   open     msrpc         Microsoft Windows RPC
+137/tcp   filtered netbios-ns
+445/tcp   open     microsoft-ds?
+2222/tcp  open     ssh           (protocol 2.0)
+5040/tcp  open     unknown
+6463/tcp  open     unknown
+8080/tcp  open     http-proxy    servidor
+27036/tcp open     ssl/steam     Valve Steam In-Home Streaming service (TLSv1.2 PSK)
+49664/tcp open     unknown
+49665/tcp open     unknown
+49666/tcp open     unknown
+49667/tcp open     unknown
+49668/tcp open     unknown
+49670/tcp open     unknown
+52895/tcp open     unknown
+52896/tcp open     unknown
+57691/tcp open     unknown
+3 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port2222-TCP:V=7.993%I=7%D=12/1%Time=6B0F733C%P=i686-pc-windows-windows
+SF:%r(NULL,12,"SSH-2\.0-Servidor\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port8080-TCP:V=7.993%I=7%D=12/1%Time=6B0F733C%P=i686-pc-windows-windows
+SF:%r(GetRequest,1C2,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20servidor\r\nDat
+SF:e:\x20Wed,\x2002\x20Dec\x202026\x2001:24:12\x20GMT\r\nContent-Type:\x20
+SF:text/html;\x20charset=utf-8\r\nX-Content-Type-Options:\x20nosniff\r\nX-
+SF:Frame-Options:\x20DENY\r\nContent-Security-Policy:\x20default-src\x20's
+SF:elf'\r\nReferrer-Policy:\x20no-referrer\r\nContent-Length:\x20184\r\n\r
+SF:\n<!doctype\x20html><html><head><meta\x20charset='utf-8'><title>Sistema
+SF:\x20em\x20Homologacao</title></head><body><h1>Sistema\x20em\x20Homologa
+SF:cao</h1><p>Ambiente\x20de\x20testes\x20\(laboratorio\)\.</p></body></ht
+SF:ml>")%r(HTTPOptions,21D,"HTTP/1\.0\x20501\x20Unsupported\x20method\x20\
+SF:('OPTIONS'\)\r\nServer:\x20servidor\r\nDate:\x20Wed,\x2002\x20Dec\x2020
+SF:26\x2001:24:12\x20GMT\r\nConnection:\x20close\r\nContent-Type:\x20text/
+SF:html;charset=utf-8\r\nContent-Length:\x20360\r\n\r\n<!DOCTYPE\x20HTML>\
+SF:n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\x20\x20\x20\x20<
+SF:title>Error\x20response</title>\n\x20\x20\x20\x20</head>\n\x20\x20\x20\
+SF:x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\x20response</h1>\n
+SF:\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x20501</p>\n\x20\x20\
+SF:x20\x20\x20\x20\x20\x20<p>Message:\x20Unsupported\x20method\x20\('OPTIO
+SF:NS'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code\x20explan
+SF:ation:\x20501\x20-\x20Server\x20does\x20not\x20support\x20this\x20opera
+SF:tion\.</p>\n\x20\x20\x20\x20</body>\n</html>\n")%r(RTSPRequest,16C,"<!D
+SF:OCTYPE\x20HTML>\n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\
+SF:x20\x20\x20\x20<title>Error\x20response</title>\n\x20\x20\x20\x20</head
+SF:>\n\x20\x20\x20\x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\x2
+SF:0response</h1>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x2040
+SF:0</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Message:\x20Bad\x20request\x2
+SF:0version\x20\('RTSP/1\.0'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>E
+SF:rror\x20code\x20explanation:\x20400\x20-\x20Bad\x20request\x20syntax\x2
+SF:0or\x20unsupported\x20method\.</p>\n\x20\x20\x20\x20</body>\n</html>\n"
+SF:);
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port57691-TCP:V=7.993%I=7%D=12/1%Time=6B0F733C%P=i686-pc-windows-window
+SF:s%r(GetRequest,C0,"HTTP/1\.0\x20400\x20Bad\x20Request\r\nContent-Type:\
+SF:x20application/json\r\nContent-Length:\x2093\r\nConnection:\x20close\r\
+SF:n\r\n{\"status\":102,\"statusString\":\"ERROR-BAD-REQUEST\",\"spotifyEr
+SF:ror\":0,\"responseSource\":\"Spotify\"}")%r(HTTPOptions,C0,"HTTP/1\.0\x
+SF:20400\x20Bad\x20Request\r\nContent-Type:\x20application/json\r\nContent
+SF:-Length:\x2093\r\nConnection:\x20close\r\n\r\n{\"status\":102,\"statusS
+SF:tring\":\"ERROR-BAD-REQUEST\",\"spotifyError\":0,\"responseSource\":\"S
+SF:potify\"}")%r(FourOhFourRequest,C0,"HTTP/1\.0\x20400\x20Bad\x20Request\
+SF:r\nContent-Type:\x20application/json\r\nContent-Length:\x2093\r\nConnec
+SF:tion:\x20close\r\n\r\n{\"status\":102,\"statusString\":\"ERROR-BAD-REQU
+SF:EST\",\"spotifyError\":0,\"responseSource\":\"Spotify\"}");
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 27.97 seconds
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-01 22:24 -0300
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.017s latency).
+
+PORT     STATE  SERVICE     VERSION
+2121/tcp closed ccproxy-ftp
+2222/tcp open   ssh         (protocol 2.0)
+| fingerprint-strings: 
+|   NULL: 
+|_    SSH-2.0-Servidor
+8000/tcp closed http-alt
+8080/tcp open   http-proxy  servidor
+|_http-server-header: servidor
+| fingerprint-strings: 
+|   GetRequest: 
+|     HTTP/1.0 200 OK
+|     Server: servidor
+|     Date: Wed, 02 Dec 2026 01:24:37 GMT
+|     Content-Type: text/html; charset=utf-8
+|     X-Content-Type-Options: nosniff
+|     X-Frame-Options: DENY
+|     Content-Security-Policy: default-src 'self'
+|     Referrer-Policy: no-referrer
+|     Content-Length: 184
+|     <!doctype html><html><head><meta charset='utf-8'><title>Sistema em Homologacao</title></head><body><h1>Sistema em Homologacao</h1><p>Ambiente de testes (laboratorio).</p></body></html>
+|   HTTPOptions: 
+|     HTTP/1.0 501 Unsupported method ('OPTIONS')
+|     Server: servidor
+|     Date: Wed, 02 Dec 2026 01:24:37 GMT
+|     Connection: close
+|     Content-Type: text/html;charset=utf-8
+|     Content-Length: 360
+|     <!DOCTYPE HTML>
+|     <html lang="en">
+|     <head>
+|     <meta charset="utf-8">
+|     <title>Error response</title>
+|     </head>
+|     <body>
+|     <h1>Error response</h1>
+|     <p>Error code: 501</p>
+|     <p>Message: Unsupported method ('OPTIONS').</p>
+|     <p>Error code explanation: 501 - Server does not support this operation.</p>
+|     </body>
+|     </html>
+|   RTSPRequest: 
+|     <!DOCTYPE HTML>
+|     <html lang="en">
+|     <head>
+|     <meta charset="utf-8">
+|     <title>Error response</title>
+|     </head>
+|     <body>
+|     <h1>Error response</h1>
+|     <p>Error code: 400</p>
+|     <p>Message: Bad request version ('RTSP/1.0').</p>
+|     <p>Error code explanation: 400 - Bad request syntax or unsupported method.</p>
+|     </body>
+|_    </html>
+|_http-open-proxy: Proxy might be redirecting requests
+|_http-title: Sistema em Homologacao
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port2222-TCP:V=7.993%I=7%D=12/1%Time=6B0F7355%P=i686-pc-windows-windows
+SF:%r(NULL,12,"SSH-2\.0-Servidor\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port8080-TCP:V=7.993%I=7%D=12/1%Time=6B0F7355%P=i686-pc-windows-windows
+SF:%r(GetRequest,1C2,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20servidor\r\nDat
+SF:e:\x20Wed,\x2002\x20Dec\x202026\x2001:24:37\x20GMT\r\nContent-Type:\x20
+SF:text/html;\x20charset=utf-8\r\nX-Content-Type-Options:\x20nosniff\r\nX-
+SF:Frame-Options:\x20DENY\r\nContent-Security-Policy:\x20default-src\x20's
+SF:elf'\r\nReferrer-Policy:\x20no-referrer\r\nContent-Length:\x20184\r\n\r
+SF:\n<!doctype\x20html><html><head><meta\x20charset='utf-8'><title>Sistema
+SF:\x20em\x20Homologacao</title></head><body><h1>Sistema\x20em\x20Homologa
+SF:cao</h1><p>Ambiente\x20de\x20testes\x20\(laboratorio\)\.</p></body></ht
+SF:ml>")%r(HTTPOptions,21D,"HTTP/1\.0\x20501\x20Unsupported\x20method\x20\
+SF:('OPTIONS'\)\r\nServer:\x20servidor\r\nDate:\x20Wed,\x2002\x20Dec\x2020
+SF:26\x2001:24:37\x20GMT\r\nConnection:\x20close\r\nContent-Type:\x20text/
+SF:html;charset=utf-8\r\nContent-Length:\x20360\r\n\r\n<!DOCTYPE\x20HTML>\
+SF:n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\x20\x20\x20\x20<
+SF:title>Error\x20response</title>\n\x20\x20\x20\x20</head>\n\x20\x20\x20\
+SF:x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\x20response</h1>\n
+SF:\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x20501</p>\n\x20\x20\
+SF:x20\x20\x20\x20\x20\x20<p>Message:\x20Unsupported\x20method\x20\('OPTIO
+SF:NS'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code\x20explan
+SF:ation:\x20501\x20-\x20Server\x20does\x20not\x20support\x20this\x20opera
+SF:tion\.</p>\n\x20\x20\x20\x20</body>\n</html>\n")%r(RTSPRequest,16C,"<!D
+SF:OCTYPE\x20HTML>\n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\
+SF:x20\x20\x20\x20<title>Error\x20response</title>\n\x20\x20\x20\x20</head
+SF:>\n\x20\x20\x20\x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\x2
+SF:0response</h1>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x2040
+SF:0</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Message:\x20Bad\x20request\x2
+SF:0version\x20\('RTSP/1\.0'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>E
+SF:rror\x20code\x20explanation:\x20400\x20-\x20Bad\x20request\x20syntax\x2
+SF:0or\x20unsupported\x20method\.</p>\n\x20\x20\x20\x20</body>\n</html>\n"
+SF:);
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 17.70 seconds
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-01 22:24 -0300
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00s latency).
+
+PORT     STATE SERVICE VERSION
+2222/tcp open  ssh     (protocol 2.0)
+| ssh-auth-methods: 
+|   Supported authentication methods: 
+|_    publickey
+| ssh2-enum-algos: 
+|   kex_algorithms: (9)
+|       mlkem768x25519-sha256
+|       curve25519-sha256@libssh.org
+|       ecdh-sha2-nistp256
+|       ecdh-sha2-nistp384
+|       ecdh-sha2-nistp521
+|       diffie-hellman-group16-sha512
+|       diffie-hellman-group-exchange-sha256
+|       diffie-hellman-group14-sha256
+|       kex-strict-s-v00@openssh.com
+|   server_host_key_algorithms: (2)
+|       rsa-sha2-512
+|       rsa-sha2-256
+|   encryption_algorithms: (5)
+|       aes128-ctr
+|       aes192-ctr
+|       aes256-ctr
+|       aes128-gcm@openssh.com
+|       aes256-gcm@openssh.com
+|   mac_algorithms: (4)
+|       hmac-sha2-256
+|       hmac-sha2-512
+|       hmac-sha2-256-etm@openssh.com
+|       hmac-sha2-512-etm@openssh.com
+|   compression_algorithms: (1)
+|_      none
+| fingerprint-strings: 
+|   NULL: 
+|_    SSH-2.0-Servidor
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port2222-TCP:V=7.993%I=7%D=12/1%Time=6B0F7366%P=i686-pc-windows-windows
+SF:%r(NULL,12,"SSH-2\.0-Servidor\r\n");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 6.41 seconds
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-01 22:24 -0300
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00s latency).
+
+PORT     STATE SERVICE    VERSION
+8080/tcp open  http-proxy servidor
+|_http-server-header: servidor
+| http-headers: 
+|   Server: servidor
+|   Date: Wed, 02 Dec 2026 01:25:31 GMT
+|   Content-Type: text/html; charset=utf-8
+|   X-Content-Type-Options: nosniff
+|   X-Frame-Options: DENY
+|   Content-Security-Policy: default-src 'self'
+|   Referrer-Policy: no-referrer
+|   Content-Length: 184
+|   
+|_  (Request type: GET)
+| fingerprint-strings: 
+|   GetRequest: 
+|     HTTP/1.0 200 OK
+|     Server: servidor
+|     Date: Wed, 02 Dec 2026 01:25:01 GMT
+|     Content-Type: text/html; charset=utf-8
+|     X-Content-Type-Options: nosniff
+|     X-Frame-Options: DENY
+|     Content-Security-Policy: default-src 'self'
+|     Referrer-Policy: no-referrer
+|     Content-Length: 184
+|     <!doctype html><html><head><meta charset='utf-8'><title>Sistema em Homologacao</title></head><body><h1>Sistema em Homologacao</h1><p>Ambiente de testes (laboratorio).</p></body></html>
+|   HTTPOptions: 
+|     HTTP/1.0 501 Unsupported method ('OPTIONS')
+|     Server: servidor
+|     Date: Wed, 02 Dec 2026 01:25:01 GMT
+|     Connection: close
+|     Content-Type: text/html;charset=utf-8
+|     Content-Length: 360
+|     <!DOCTYPE HTML>
+|     <html lang="en">
+|     <head>
+|     <meta charset="utf-8">
+|     <title>Error response</title>
+|     </head>
+|     <body>
+|     <h1>Error response</h1>
+|     <p>Error code: 501</p>
+|     <p>Message: Unsupported method ('OPTIONS').</p>
+|     <p>Error code explanation: 501 - Server does not support this operation.</p>
+|     </body>
+|     </html>
+|   RTSPRequest: 
+|     <!DOCTYPE HTML>
+|     <html lang="en">
+|     <head>
+|     <meta charset="utf-8">
+|     <title>Error response</title>
+|     </head>
+|     <body>
+|     <h1>Error response</h1>
+|     <p>Error code: 400</p>
+|     <p>Message: Bad request version ('RTSP/1.0').</p>
+|     <p>Error code explanation: 400 - Bad request syntax or unsupported method.</p>
+|     </body>
+|_    </html>
+|_http-title: Sistema em Homologacao
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.993%I=7%D=12/1%Time=6B0F736D%P=i686-pc-windows-windows
+SF:%r(GetRequest,1C2,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20servidor\r\nDat
+SF:e:\x20Wed,\x2002\x20Dec\x202026\x2001:25:01\x20GMT\r\nContent-Type:\x20
+SF:text/html;\x20charset=utf-8\r\nX-Content-Type-Options:\x20nosniff\r\nX-
+SF:Frame-Options:\x20DENY\r\nContent-Security-Policy:\x20default-src\x20's
+SF:elf'\r\nReferrer-Policy:\x20no-referrer\r\nContent-Length:\x20184\r\n\r
+SF:\n<!doctype\x20html><html><head><meta\x20charset='utf-8'><title>Sistema
+SF:\x20em\x20Homologacao</title></head><body><h1>Sistema\x20em\x20Homologa
+SF:cao</h1><p>Ambiente\x20de\x20testes\x20\(laboratorio\)\.</p></body></ht
+SF:ml>")%r(HTTPOptions,21D,"HTTP/1\.0\x20501\x20Unsupported\x20method\x20\
+SF:('OPTIONS'\)\r\nServer:\x20servidor\r\nDate:\x20Wed,\x2002\x20Dec\x2020
+SF:26\x2001:25:01\x20GMT\r\nConnection:\x20close\r\nContent-Type:\x20text/
+SF:html;charset=utf-8\r\nContent-Length:\x20360\r\n\r\n<!DOCTYPE\x20HTML>\
+SF:n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\x20\x20\x20\x20<
+SF:title>Error\x20response</title>\n\x20\x20\x20\x20</head>\n\x20\x20\x20\
+SF:x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\x20response</h1>\n
+SF:\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x20501</p>\n\x20\x20\
+SF:x20\x20\x20\x20\x20\x20<p>Message:\x20Unsupported\x20method\x20\('OPTIO
+SF:NS'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code\x20explan
+SF:ation:\x20501\x20-\x20Server\x20does\x20not\x20support\x20this\x20opera
+SF:tion\.</p>\n\x20\x20\x20\x20</body>\n</html>\n")%r(RTSPRequest,16C,"<!D
+SF:OCTYPE\x20HTML>\n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\
+SF:x20\x20\x20\x20<title>Error\x20response</title>\n\x20\x20\x20\x20</head
+SF:>\n\x20\x20\x20\x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\x2
+SF:0response</h1>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x2040
+SF:0</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Message:\x20Bad\x20request\x2
+SF:0version\x20\('RTSP/1\.0'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>E
+SF:rror\x20code\x20explanation:\x20400\x20-\x20Bad\x20request\x20syntax\x2
+SF:0or\x20unsupported\x20method\.</p>\n\x20\x20\x20\x20</body>\n</html>\n"
+SF:);
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 37.63 seconds
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-01 22:25 -0300
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0017s latency).
+
+PORT      STATE         SERVICE
+53/udp    closed        domain
+67/udp    closed        dhcps
+68/udp    closed        dhcpc
+69/udp    closed        tftp
+123/udp   open|filtered ntp
+135/udp   closed        msrpc
+137/udp   open|filtered netbios-ns
+138/udp   closed        netbios-dgm
+139/udp   closed        netbios-ssn
+161/udp   closed        snmp
+162/udp   closed        snmptrap
+445/udp   closed        microsoft-ds
+500/udp   closed        isakmp
+514/udp   closed        syslog
+520/udp   closed        route
+631/udp   closed        ipp
+1434/udp  closed        ms-sql-m
+1900/udp  open|filtered upnp
+4500/udp  open|filtered nat-t-ike
+49152/udp closed        unknown
+
+Nmap done: 1 IP address (1 host up) scanned in 1.45 seconds
+== Fim: 01/12/2026 22:25:35. Evidencias em C:\Users\danii\OneDrive\Área de Trabalho\projeto-integrador-seguranca\entrega3-varredura-portas\evidencias\depois ==

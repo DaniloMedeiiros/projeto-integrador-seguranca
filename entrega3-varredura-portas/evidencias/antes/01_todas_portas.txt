@@ -1,0 +1,41 @@
+# Nmap 7.993 scan initiated Tue Dec  1 22:22:51 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sV -p- -T4 -oN "C:\\Users\\danii\\OneDrive\\Área de Trabalho\\projeto-integrador-seguranca\\entrega3-varredura-portas\\evidencias\\antes\\01_todas_portas.txt" -oX "C:\\Users\\danii\\OneDrive\\Área de Trabalho\\projeto-integrador-seguranca\\entrega3-varredura-portas\\evidencias\\antes\\01_todas_portas.xml" 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00023s latency).
+Not shown: 65516 closed tcp ports (reset)
+PORT      STATE    SERVICE       VERSION
+135/tcp   open     msrpc         Microsoft Windows RPC
+137/tcp   filtered netbios-ns
+445/tcp   open     microsoft-ds?
+2121/tcp  open     ftp           pyftpdlib 2.2.0
+2222/tcp  open     ssh           Paramiko Python sshd 5.1.0 (protocol 2.0)
+5040/tcp  open     unknown
+6463/tcp  open     unknown
+8000/tcp  open     http          SimpleHTTPServer 0.6 (Python 3.12.10)
+8080/tcp  open     http          BaseHTTPServer 0.6 (Python 3.12.10)
+27036/tcp open     ssl/steam     Valve Steam In-Home Streaming service (TLSv1.2 PSK)
+49664/tcp open     unknown
+49665/tcp open     unknown
+49666/tcp open     unknown
+49667/tcp open     unknown
+49668/tcp open     unknown
+49670/tcp open     unknown
+52895/tcp open     unknown
+52896/tcp open     unknown
+57691/tcp open     unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port57691-TCP:V=7.993%I=7%D=12/1%Time=6B0F72F6%P=i686-pc-windows-window
+SF:s%r(GetRequest,C0,"HTTP/1\.0\x20400\x20Bad\x20Request\r\nContent-Type:\
+SF:x20application/json\r\nContent-Length:\x2093\r\nConnection:\x20close\r\
+SF:n\r\n{\"status\":102,\"statusString\":\"ERROR-BAD-REQUEST\",\"spotifyEr
+SF:ror\":0,\"responseSource\":\"Spotify\"}")%r(HTTPOptions,C0,"HTTP/1\.0\x
+SF:20400\x20Bad\x20Request\r\nContent-Type:\x20application/json\r\nContent
+SF:-Length:\x2093\r\nConnection:\x20close\r\n\r\n{\"status\":102,\"statusS
+SF:tring\":\"ERROR-BAD-REQUEST\",\"spotifyError\":0,\"responseSource\":\"S
+SF:potify\"}")%r(FourOhFourRequest,C0,"HTTP/1\.0\x20400\x20Bad\x20Request\
+SF:r\nContent-Type:\x20application/json\r\nContent-Length:\x2093\r\nConnec
+SF:tion:\x20close\r\n\r\n{\"status\":102,\"statusString\":\"ERROR-BAD-REQU
+SF:EST\",\"spotifyError\":0,\"responseSource\":\"Spotify\"}");
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Dec  1 22:23:14 2026 -- 1 IP address (1 host up) scanned in 22.92 seconds

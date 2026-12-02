@@ -1,0 +1,16 @@
+Testando o SSH do laboratorio no modo: inseguro
+test_chave_autorizada_entra (__main__.TestSSH.test_chave_autorizada_entra) ... ok
+test_chave_desconhecida_nao_entra (__main__.TestSSH.test_chave_desconhecida_nao_entra) ... ok
+test_cliente_so_com_cifra_cbc (__main__.TestSSH.test_cliente_so_com_cifra_cbc)
+Um cliente 'antigo' que so fala aes-cbc + hmac-sha1. ... 
+    cifra negociada: aes128-cbc / mac: hmac-sha1
+ok
+test_login_por_senha_nao_entra (__main__.TestSSH.test_login_por_senha_nao_entra) ... ok
+test_metodos_de_autenticacao (__main__.TestSSH.test_metodos_de_autenticacao) ... 
+    metodos anunciados: ['password', 'publickey']
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.372s
+
+OK

@@ -1,0 +1,76 @@
+# Nmap 7.993 scan initiated Tue Dec  1 22:24:02 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sV -p- -T4 -oN "C:\\Users\\danii\\OneDrive\\Área de Trabalho\\projeto-integrador-seguranca\\entrega3-varredura-portas\\evidencias\\depois\\01_todas_portas.txt" -oX "C:\\Users\\danii\\OneDrive\\Área de Trabalho\\projeto-integrador-seguranca\\entrega3-varredura-portas\\evidencias\\depois\\01_todas_portas.xml" 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000037s latency).
+Not shown: 65518 closed tcp ports (reset)
+PORT      STATE    SERVICE       VERSION
+135/tcp   open     msrpc         Microsoft Windows RPC
+137/tcp   filtered netbios-ns
+445/tcp   open     microsoft-ds?
+2222/tcp  open     ssh           (protocol 2.0)
+5040/tcp  open     unknown
+6463/tcp  open     unknown
+8080/tcp  open     http-proxy    servidor
+27036/tcp open     ssl/steam     Valve Steam In-Home Streaming service (TLSv1.2 PSK)
+49664/tcp open     unknown
+49665/tcp open     unknown
+49666/tcp open     unknown
+49667/tcp open     unknown
+49668/tcp open     unknown
+49670/tcp open     unknown
+52895/tcp open     unknown
+52896/tcp open     unknown
+57691/tcp open     unknown
+3 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port2222-TCP:V=7.993%I=7%D=12/1%Time=6B0F733C%P=i686-pc-windows-windows
+SF:%r(NULL,12,"SSH-2\.0-Servidor\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port8080-TCP:V=7.993%I=7%D=12/1%Time=6B0F733C%P=i686-pc-windows-windows
+SF:%r(GetRequest,1C2,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20servidor\r\nDat
+SF:e:\x20Wed,\x2002\x20Dec\x202026\x2001:24:12\x20GMT\r\nContent-Type:\x20
+SF:text/html;\x20charset=utf-8\r\nX-Content-Type-Options:\x20nosniff\r\nX-
+SF:Frame-Options:\x20DENY\r\nContent-Security-Policy:\x20default-src\x20's
+SF:elf'\r\nReferrer-Policy:\x20no-referrer\r\nContent-Length:\x20184\r\n\r
+SF:\n<!doctype\x20html><html><head><meta\x20charset='utf-8'><title>Sistema
+SF:\x20em\x20Homologacao</title></head><body><h1>Sistema\x20em\x20Homologa
+SF:cao</h1><p>Ambiente\x20de\x20testes\x20\(laboratorio\)\.</p></body></ht
+SF:ml>")%r(HTTPOptions,21D,"HTTP/1\.0\x20501\x20Unsupported\x20method\x20\
+SF:('OPTIONS'\)\r\nServer:\x20servidor\r\nDate:\x20Wed,\x2002\x20Dec\x2020
+SF:26\x2001:24:12\x20GMT\r\nConnection:\x20close\r\nContent-Type:\x20text/
+SF:html;charset=utf-8\r\nContent-Length:\x20360\r\n\r\n<!DOCTYPE\x20HTML>\
+SF:n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\x20\x20\x20\x20<
+SF:title>Error\x20response</title>\n\x20\x20\x20\x20</head>\n\x20\x20\x20\
+SF:x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\x20response</h1>\n
+SF:\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x20501</p>\n\x20\x20\
+SF:x20\x20\x20\x20\x20\x20<p>Message:\x20Unsupported\x20method\x20\('OPTIO
+SF:NS'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code\x20explan
+SF:ation:\x20501\x20-\x20Server\x20does\x20not\x20support\x20this\x20opera
+SF:tion\.</p>\n\x20\x20\x20\x20</body>\n</html>\n")%r(RTSPRequest,16C,"<!D
+SF:OCTYPE\x20HTML>\n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\
+SF:x20\x20\x20\x20<title>Error\x20response</title>\n\x20\x20\x20\x20</head
+SF:>\n\x20\x20\x20\x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\x2
+SF:0response</h1>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x2040
+SF:0</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Message:\x20Bad\x20request\x2
+SF:0version\x20\('RTSP/1\.0'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>E
+SF:rror\x20code\x20explanation:\x20400\x20-\x20Bad\x20request\x20syntax\x2
+SF:0or\x20unsupported\x20method\.</p>\n\x20\x20\x20\x20</body>\n</html>\n"
+SF:);
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port57691-TCP:V=7.993%I=7%D=12/1%Time=6B0F733C%P=i686-pc-windows-window
+SF:s%r(GetRequest,C0,"HTTP/1\.0\x20400\x20Bad\x20Request\r\nContent-Type:\
+SF:x20application/json\r\nContent-Length:\x2093\r\nConnection:\x20close\r\
+SF:n\r\n{\"status\":102,\"statusString\":\"ERROR-BAD-REQUEST\",\"spotifyEr
+SF:ror\":0,\"responseSource\":\"Spotify\"}")%r(HTTPOptions,C0,"HTTP/1\.0\x
+SF:20400\x20Bad\x20Request\r\nContent-Type:\x20application/json\r\nContent
+SF:-Length:\x2093\r\nConnection:\x20close\r\n\r\n{\"status\":102,\"statusS
+SF:tring\":\"ERROR-BAD-REQUEST\",\"spotifyError\":0,\"responseSource\":\"S
+SF:potify\"}")%r(FourOhFourRequest,C0,"HTTP/1\.0\x20400\x20Bad\x20Request\
+SF:r\nContent-Type:\x20application/json\r\nContent-Length:\x2093\r\nConnec
+SF:tion:\x20close\r\n\r\n{\"status\":102,\"statusString\":\"ERROR-BAD-REQU
+SF:EST\",\"spotifyError\":0,\"responseSource\":\"Spotify\"}");
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Dec  1 22:24:30 2026 -- 1 IP address (1 host up) scanned in 27.97 seconds
