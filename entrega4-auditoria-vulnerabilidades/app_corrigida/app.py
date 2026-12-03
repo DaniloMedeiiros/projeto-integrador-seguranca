@@ -15,7 +15,8 @@ import secrets
 import logging
 import sqlite3
 import ipaddress
-import subprocess  # nosec B404 - usado so com lista de argumentos e entrada validada (ver C07)
+# subprocess usado so com lista de argumentos e entrada validada (ver C07)
+import subprocess  # nosec B404
 from flask import Flask, request, session, redirect, render_template_string, g, abort
 from werkzeug.security import generate_password_hash, check_password_hash
 
@@ -228,8 +229,9 @@ def diagnostico():
         log.warning("DIAGNOSTICO entrada invalida ip=%s", request.remote_addr)
         return "Endereco IP invalido.", 400
     flag = "-n" if os.name == "nt" else "-c"
-    saida = subprocess.run(["ping", flag, "1", str(ip)], shell=False,  # nosec B603 B607 - IP validado
-                           capture_output=True, text=True, timeout=15).stdout
+    # IP ja validado acima, sem shell
+    comando = ["ping", flag, "1", str(ip)]
+    saida = subprocess.run(comando, shell=False, capture_output=True, text=True, timeout=15).stdout  # nosec B603
     return pagina("<h3>Resultado do ping</h3><pre>{{ saida }}</pre>", saida=saida)
 
 

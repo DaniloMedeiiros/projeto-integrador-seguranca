@@ -1,24 +1,15 @@
-[main]	INFO	profile include tests: None
+﻿..\venv\Scripts\bandit.exe : [main]	INFO	profile include tests: None
+No linha:1 caractere:721
++ ... |No issues'; ..\venv\Scripts\bandit.exe -r app_corrigida 2>&1 | Out-F ...
++                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([main]	INFO	profile include tests: None:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
 [main]	INFO	profile exclude tests: None
 [main]	INFO	cli include tests: None
 [main]	INFO	cli exclude tests: None
 [main]	INFO	running on Python 3.12.10
-[manager]	WARNING	Test in comment: usado is not a test name or id, ignoring
-[manager]	WARNING	Test in comment: so is not a test name or id, ignoring
-[manager]	WARNING	Test in comment: com is not a test name or id, ignoring
-[manager]	WARNING	Test in comment: lista is not a test name or id, ignoring
-[manager]	WARNING	Test in comment: de is not a test name or id, ignoring
-[manager]	WARNING	Test in comment: argumentos is not a test name or id, ignoring
-[manager]	WARNING	Test in comment: e is not a test name or id, ignoring
-[manager]	WARNING	Test in comment: entrada is not a test name or id, ignoring
-[manager]	WARNING	Test in comment: validada is not a test name or id, ignoring
-[manager]	WARNING	Test in comment: ver is not a test name or id, ignoring
-[manager]	WARNING	Test in comment: C07 is not a test name or id, ignoring
-[manager]	WARNING	Test in comment: IP is not a test name or id, ignoring
-[manager]	WARNING	Test in comment: validado is not a test name or id, ignoring
-[tester]	WARNING	nosec encountered (B607), but no failed test on file app_corrigida\app.py:231
-[tester]	WARNING	nosec encountered (B603), but no failed test on file app_corrigida\app.py:231
-Run started:2026-12-02 01:21:36.548743+00:00
+Run started:2026-12-03 00:15:46.034812+00:00
 
 Test results:
 	No issues identified.
@@ -26,7 +17,7 @@ Test results:
 Code scanned:
 	Total lines of code: 185
 	Total lines skipped (#nosec): 0
-	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 3
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 2
 
 Run metrics:
 	Total issues (by severity):
